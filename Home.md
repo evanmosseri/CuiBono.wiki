@@ -5,7 +5,7 @@
 CS373-IDB is the final project for CS373 Software Engineering at the University of Texas at Austin. The project consists of three separate phases each of which challenge our knowledge of software engineering principles.
 Our group has chosen to implement a Texan Legislature database that we are calling Cui Bono.
 
-At its core, Cui Bono is a service that provides details on Texan bills, the legislators,contributions made and the contributors Cui Bono is basically your guide to Texas Legislature.
+At its core, Cui Bono is a service that provides details on Texan bills, the legislators, the committees and the districts. Cui Bono is basically your guide to Texas Legislature.
 
 ## About The Team
 
